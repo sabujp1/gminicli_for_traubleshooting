@@ -1,0 +1,21 @@
+# Network Device Inventory
+# Add your devices here. The AI can refer to them by 'name'.
+
+devices:
+  - name: core-mikrotik
+    ip: 192.168.88.1
+    user: admin
+    password: lab123
+    vendor: mikrotik_routeros
+
+  - name: edge-cisco
+    ip: 10.0.0.1
+    user: cisco
+    password: cisco_password
+    vendor: cisco_ios
+
+  - name: agg-huawei
+    ip: 172.16.0.1
+    user: huawei
+    password: huawei_password
+    vendor: huawei
