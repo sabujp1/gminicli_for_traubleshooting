@@ -1,0 +1,11 @@
+netmiko
+google-generativeai
+chromadb
+langchain
+langchain-google-genai
+python-dotenv
+googlesearch-python
+requests
+beautifulsoup4
+pydantic
+PyYAML

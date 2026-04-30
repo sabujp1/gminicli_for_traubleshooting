@@ -1,0 +1,18 @@
+# Virtual Environment
+venv/
+.venv/
+
+# Credentials
+.env
+inventory.yaml
+
+# Local Knowledge Base
+chroma_db/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# IDEs
+.vscode/
+.idea/
